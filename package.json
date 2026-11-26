@@ -1,0 +1,7 @@
+{
+  "name": "makefun-one-liner-laughs-20261126",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-Liner Laughs — a single funny line written to /output/entry.txt by main.ts (Node 22, deterministic, no network). Entry for make.fun competition u-coral-404-one-liner-laughs-aa872d41."
+}
